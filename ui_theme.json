@@ -1,0 +1,23 @@
+{
+  "app_title": "文档格式转换台",
+  "hero_title": "PDF / Word 双向转换",
+  "hero_subtitle": "支持 PDF 转 Word、Word 转 PDF，以及可保存的界面主题配置",
+  "theme_name": "Aurora Mint",
+  "window_bg": "#eef6f3",
+  "panel_bg": "#f8fcfa",
+  "card_bg": "#ffffff",
+  "accent": "#1f8f6b",
+  "accent_alt": "#165e49",
+  "text_primary": "#17352c",
+  "text_secondary": "#4d6a61",
+  "border": "#d5e4de",
+  "success": "#18794e",
+  "warning": "#9a5b00",
+  "error": "#b42318",
+  "button_text": "#ffffff",
+  "input_bg": "#ffffff",
+  "title_font": "Microsoft YaHei UI",
+  "body_font": "Microsoft YaHei UI",
+  "title_size": 24,
+  "body_size": 10
+}
